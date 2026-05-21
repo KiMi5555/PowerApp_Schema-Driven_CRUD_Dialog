@@ -1,6 +1,15 @@
 # Schema-Driven CRUD Dialog w/Guide + Download  + DEMO
 
-Been experimenting with a reusable CRUD dialog pattern for Canvas Apps to reduce repetitive form building/maintenance once apps start scaling.
+# Why I Built This
+
+After building multiple CRUD apps, repetitive form maintenance became painful:
+
+* duplicated controls
+* Patch logic all over the place
+* layout inconsistencies
+* hardcoded validation everywhere
+
+Wanted to explore a more configurable + maintainable approach for Canvas Apps at scale.
 
 DEMO Video here: [https://www.reddit.com/r/PowerApps/comments/1tjbygb/schemadriven_crud_form_dialog_downloadable/]
 
@@ -128,15 +137,7 @@ The FormData can be accessed using `LookUp(Self.FormData, Label = "MyLabel").Val
       }
     );
 
-# Why I Built This
+# Feedback Please ❤️
 
-After building multiple CRUD apps, repetitive form maintenance became painful:
-
-* duplicated controls
-* Patch logic all over the place
-* layout inconsistencies
-* hardcoded validation everywhere
-
-Wanted to explore a more configurable + maintainable approach for Canvas Apps.
-
+Would love feedback / ideas / criticism from others experimenting with similar patterns.
 Would love feedback / ideas / criticism from others experimenting with similar patterns.
